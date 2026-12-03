@@ -322,14 +322,15 @@ a {
   padding: 0;
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: clamp(0.65rem, 1.25vw, 1.2rem);
 }
 
 .nav-list a {
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   font-weight: 400;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   text-decoration: none;
+  white-space: nowrap;
   color: rgba(250, 245, 234, 0.88);
   padding-block: 0.35rem;
   position: relative;
@@ -417,7 +418,7 @@ a {
   display: none;
 }
 
-@media (min-width: 960px) {
+@media (min-width: 1024px) {
   .primary-nav {
     display: block;
   }
@@ -2513,3 +2514,674 @@ dialog::backdrop {
   }
 }
 
+
+/* ==========================================================================
+   MULTI-PAGE NAVIGATION, PLUM THEME & FESTIVE / SHOP COMPONENTS
+   ========================================================================== */
+
+/* Active page pill & section sub-links in navbar */
+.nav-divider {
+  width: 1px;
+  height: 18px;
+  background-color: rgba(212, 175, 106, 0.32);
+}
+
+.nav-list a.nav-page-link {
+  font-weight: 500;
+  padding: 0.35rem 0.72rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+}
+
+.nav-list a.nav-page-link::after {
+  display: none;
+}
+
+.nav-list a.nav-page-link.is-active {
+  background-color: rgba(212, 175, 106, 0.18);
+  border-color: rgba(212, 175, 106, 0.72);
+  color: var(--gold-bright);
+}
+
+.mobile-nav-group-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(231, 203, 143, 0.72);
+  margin: 1rem 0 0.35rem;
+}
+
+.mobile-nav-links a.is-active {
+  color: var(--gold-bright);
+  font-weight: 600;
+}
+
+/* Plum Theme Palette (Festive Diwali & Shop All pages) */
+body[data-theme="plum"] {
+  --burgundy: #43124a;
+  --burgundy-deep: #2d0a33;
+  --burgundy-soft: #5f1d69;
+  --forest: #126149;
+  --forest-deep: #0b4130;
+  --gold: #f5b83d;
+  --gold-bright: #ffd67a;
+  --gold-deep: #c98d1a;
+  --cream: #fff6ec;
+  --cream-warm: #fcead8;
+  --ivory: #fffbf6;
+  --ink: #2c1031;
+  --ink-muted: #67476d;
+  --pink-soft: #f7a8c4;
+  --magenta: #c82569;
+  --magenta-deep: #a51c55;
+  --border-gold: rgba(245, 184, 61, 0.45);
+  --border-gold-strong: rgba(245, 184, 61, 0.85);
+}
+
+body[data-theme="plum"] .site-header {
+  background-color: rgba(45, 10, 51, 0.9);
+  border-bottom-color: rgba(245, 184, 61, 0.38);
+}
+
+body[data-theme="plum"] .site-header.is-scrolled {
+  background-color: rgba(36, 7, 41, 0.96);
+}
+
+body[data-theme="plum"] .brand-name {
+  color: var(--pink-soft);
+}
+
+body[data-theme="plum"] .hero {
+  background-color: var(--burgundy);
+}
+
+body[data-theme="plum"] .hero-title {
+  color: var(--pink-soft);
+}
+
+body[data-theme="plum"] .btn-burgundy {
+  background-color: var(--magenta);
+  border-color: var(--magenta);
+}
+
+body[data-theme="plum"] .btn-burgundy:hover:not(:disabled) {
+  background-color: var(--magenta-deep);
+}
+
+body[data-theme="plum"] .category-tab[aria-selected="true"] {
+  background-color: var(--magenta);
+}
+
+body[data-theme="plum"] .variant-btn[aria-pressed="true"] {
+  background-color: var(--burgundy);
+  border-color: var(--burgundy);
+}
+
+body[data-theme="plum"] .cart-header,
+body[data-theme="plum"] .site-footer {
+  background-color: var(--burgundy-deep);
+}
+
+body[data-theme="plum"] .footer-logo {
+  color: var(--pink-soft);
+}
+
+/* New Badge Tones */
+.badge-magenta {
+  background-color: #c82569;
+  color: #fffaf6;
+}
+
+.badge-plum {
+  background-color: #43124a;
+  color: #f7a8c4;
+  border: 1px solid rgba(245, 184, 61, 0.55);
+}
+
+/* Seasonal Struck-Through Prices & Savings */
+.variant-price-wrap {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.32rem;
+}
+
+.variant-struck,
+.price-struck {
+  font-size: 0.78em;
+  font-weight: 400;
+  color: var(--ink-muted);
+  opacity: 0.8;
+  text-decoration: line-through;
+}
+
+.variant-btn[aria-pressed="true"] .variant-struck {
+  color: rgba(255, 250, 246, 0.72);
+}
+
+.card-price-stack {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.save-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--forest);
+}
+
+.no-fragrance-note {
+  margin: 0;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--cream);
+  border: 1px dashed var(--border-gold);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+/* Deepa 4-Design Picker Grid (Shop -> Deepa Gift Box) */
+.deepa-picker-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.deepa-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.card-select-compact {
+  min-block-size: 36px;
+  padding: 0.32rem 0.5rem;
+  font-size: 0.78rem;
+}
+
+/* ==========================================================================
+   Festive Page Specific Sections
+   ========================================================================== */
+.festive-hero-showcase {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(0.85rem, 2.5vw, 1.75rem);
+  margin-block: 0.35rem;
+}
+
+.festive-medallion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  text-decoration: none;
+}
+
+.festive-circle {
+  width: clamp(104px, 24vw, 168px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  padding: 5px;
+  border: 3px solid var(--pink-soft);
+  background-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.48);
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.festive-medallion-center .festive-circle {
+  width: clamp(128px, 30vw, 206px);
+  border-color: var(--gold);
+}
+
+.festive-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: transform 0.5s ease;
+}
+
+.festive-medallion:hover .festive-circle {
+  transform: translateY(-4px);
+}
+
+.festive-medallion:hover .festive-circle img {
+  transform: scale(1.06);
+}
+
+.festive-medallion span {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  color: var(--gold-bright);
+}
+
+.deal-banner {
+  width: 100%;
+  max-width: 780px;
+  background: linear-gradient(135deg, #c82569 0%, #9b1a50 100%);
+  border: 1.5px solid rgba(247, 168, 196, 0.65);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.2rem, 3vw, 1.85rem);
+  text-align: center;
+  color: var(--ivory);
+  box-shadow: 0 20px 44px -16px rgba(0, 0, 0, 0.45);
+}
+
+.deal-banner-kicker {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  margin-bottom: 0.3rem;
+}
+
+.deal-banner h2 {
+  font-size: clamp(1.45rem, 3vw, 2.1rem);
+  color: #ffffff;
+  margin-bottom: 0.35rem;
+}
+
+.deal-banner-sub {
+  font-size: 0.96rem;
+  color: rgba(255, 250, 246, 0.94);
+  margin-bottom: 0.65rem;
+}
+
+.deal-banner-pill {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--gold);
+  color: var(--burgundy-deep);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.festive-pillars {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.85rem;
+  width: 100%;
+  max-width: 820px;
+}
+
+@media (min-width: 640px) {
+  .festive-pillars {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.festive-pillar {
+  background-color: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(247, 168, 196, 0.32);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1rem;
+  text-align: center;
+}
+
+.festive-pillar h3 {
+  font-size: 1rem;
+  color: var(--pink-soft);
+  margin-bottom: 0.2rem;
+}
+
+.festive-pillar p {
+  font-size: 0.8rem;
+  color: rgba(255, 246, 236, 0.86);
+  margin: 0;
+}
+
+.mix-match-strip {
+  max-width: 780px;
+  margin: 0 auto 2rem;
+  padding: 0.95rem 1.25rem;
+  border-radius: var(--radius-md);
+  background-color: var(--burgundy);
+  color: var(--ivory);
+  border: 1px solid var(--gold);
+  text-align: center;
+}
+
+.mix-match-strip strong {
+  color: var(--gold-bright);
+  display: block;
+  font-size: 0.96rem;
+}
+
+.mix-match-strip span {
+  font-size: 0.8rem;
+  color: rgba(255, 246, 236, 0.86);
+}
+
+.deepa-guide-note {
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  margin-top: 1.75rem;
+}
+
+/* Deepa Gift Box Spotlight on Festive Page */
+.spotlight-card {
+  background-color: var(--ivory);
+  border: 1.5px solid var(--gold);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.75rem;
+  align-items: center;
+  box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 780px) {
+  .spotlight-card {
+    grid-template-columns: 280px minmax(0, 1fr);
+  }
+}
+
+.spotlight-img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-gold);
+}
+
+.spotlight-copy h2 {
+  font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+  color: var(--burgundy-deep);
+  margin-bottom: 0.5rem;
+}
+
+.spotlight-copy p {
+  color: var(--ink-muted);
+  font-size: 0.93rem;
+}
+
+/* Festive 3-step strip */
+.festive-steps-section {
+  background-color: var(--cream-warm);
+  padding-block: clamp(2.75rem, 5vw, 4rem);
+}
+
+.festive-steps-card {
+  background-color: var(--ivory);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.festive-steps-grid {
+  list-style: none;
+  margin: 1.5rem 0 1.75rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .festive-steps-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.festive-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--magenta);
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* ==========================================================================
+   Shop All Page Specific Sections (Evergreen, No Christmas Decor)
+   ========================================================================== */
+.shop-hero {
+  background-color: var(--burgundy);
+  color: var(--cream);
+  padding-block: clamp(2.75rem, 5vw, 4.25rem);
+  text-align: center;
+  border-bottom: 2px solid var(--gold);
+}
+
+.shop-hero h1 {
+  font-size: clamp(2rem, 4.5vw, 3.3rem);
+  color: var(--pink-soft);
+  margin-bottom: 0.75rem;
+}
+
+.shop-hero p {
+  max-width: 62ch;
+  margin-inline: auto;
+  color: rgba(255, 246, 236, 0.88);
+  margin-bottom: 0;
+}
+
+/* 4-card Free Fragrance Strip */
+.shop-fragrance-strip {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 640px) {
+  .shop-fragrance-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 980px) {
+  .shop-fragrance-strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.shop-frag-item {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  background-color: var(--ivory);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1rem;
+  box-shadow: var(--shadow-card);
+}
+
+.frag-letter {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.frag-letter-b { background-color: #35549b; }
+.frag-letter-v { background-color: #b51f5b; }
+.frag-letter-c { background-color: #6b472d; }
+.frag-letter-l { background-color: #137356; }
+
+.shop-frag-item h3 {
+  font-size: 1rem;
+  color: var(--burgundy-deep);
+  margin-bottom: 0.1rem;
+}
+
+.shop-frag-item p {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+/* Customise Your Box Block */
+.customise-box-banner {
+  background-color: var(--burgundy);
+  color: var(--ivory);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.customise-box-banner h2 {
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  color: var(--gold-bright);
+  margin-bottom: 0.4rem;
+}
+
+.customise-box-banner p {
+  font-size: 0.92rem;
+  color: rgba(255, 246, 236, 0.88);
+  max-width: 60ch;
+  margin: 0;
+}
+
+/* Loose vs Gift Box Comparison */
+.comparison-panel {
+  margin-top: 2rem;
+  background-color: var(--ivory);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.4rem, 3vw, 2.25rem);
+  box-shadow: var(--shadow-card);
+}
+
+.comparison-panel h3 {
+  font-size: 1.35rem;
+  color: var(--burgundy-deep);
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 680px) {
+  .comparison-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.compare-card {
+  background-color: var(--cream);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.compare-card-highlight {
+  background-color: #fff2f6;
+  border: 1.5px solid var(--magenta);
+}
+
+.compare-card h4 {
+  font-size: 1.05rem;
+  color: var(--burgundy-deep);
+  margin-bottom: 0.35rem;
+}
+
+.compare-price {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--magenta);
+  margin-bottom: 0.6rem;
+}
+
+.compare-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+.comparison-kicker {
+  text-align: center;
+  font-weight: 600;
+  color: var(--forest);
+  margin: 1.15rem 0 0;
+  font-size: 0.96rem;
+}
+
+/* Custom Mould Banner */
+.custom-mould-banner {
+  margin-top: 2rem;
+  background: linear-gradient(135deg, #43124a 0%, #2d0a33 100%);
+  color: var(--ivory);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.5vw, 2.25rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.custom-mould-banner h3 {
+  font-size: clamp(1.28rem, 2.4vw, 1.7rem);
+  color: var(--gold-bright);
+  margin-bottom: 0.35rem;
+}
+
+.custom-mould-banner p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(255, 246, 236, 0.88);
+  max-width: 60ch;
+}
+
+/* Cart Enhancements for Multi-Page & Mix & Match Deal */
+.cart-item-group {
+  display: block;
+  font-size: 0.67rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--forest);
+  margin-bottom: 0.1rem;
+}
+
+.summary-line-deal dt,
+.summary-line-deal dd {
+  color: var(--forest);
+  font-weight: 600;
+}
+
+.cart-giftbox-included-note {
+  font-size: 0.78rem;
+  color: var(--forest);
+  background-color: rgba(18, 97, 73, 0.08);
+  border: 1px solid rgba(18, 97, 73, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  margin: 0;
+}

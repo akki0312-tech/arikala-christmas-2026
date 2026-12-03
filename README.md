@@ -1,6 +1,10 @@
-# ARIKALA — The Christmas Collection 2026
+# ARIKALA — Multi-Page Boutique Storefront
 
-A pure frontend boutique e-commerce storefront for **ARIKALA** (HRBR Layout, Kalyan Nagar, Bengaluru) featuring the Christmas 2026 handmade scented candle collection, custom gift hamper builder, persistent `localStorage` shopping bag, and pre-filled WhatsApp checkout.
+A pure frontend e-commerce storefront for **ARIKALA** (HRBR Layout, Kalyan Nagar, Bengaluru) across three connected pages sharing one persistent `localStorage` cart and WhatsApp checkout:
+
+1. **`index.html`** — **The Christmas Collection 2026** (burgundy, forest green, gold & cream; arch frames, category filters, custom gift hamper builder, fragrances & corporate gifting).
+2. **`festive.html`** (`/festive`) — **Diwali & Festive Special** (deep plum `#43124a`, pink `#f7a8c4`, gold `#f5b83d` & cream `#fff6ec`; clay-lamp flower deepam, struck-through regular prices controlled by `DIWALI_ACTIVE`, and automatic 3-medium-deepam Mix & Match ₹269 bundle logic).
+3. **`shop.html`** (`/shop`) — **Shop All / Evergreen Catalogue** (loose jars & tins, ready-to-gift boxes with 4-deepa picker, loose vs gift box comparison, and DIY silicone candle moulds).
 
 ---
 
@@ -8,29 +12,16 @@ A pure frontend boutique e-commerce storefront for **ARIKALA** (HRBR Layout, Kal
 
 ```text
 .
-├── index.html                  # Semantic HTML5, SEO & Open Graph meta tags, modals & drawers
+├── index.html                  # Home (Christmas Collection 2026)
+├── festive.html                # Festive / Diwali Special page (/festive)
+├── shop.html                   # Evergreen Shop All page (/shop)
+├── vercel.json                 # Clean URLs config for Vercel (/festive, /shop)
 ├── css/
-│   └── styles.css              # Luxury burgundy, forest green, gold & cream boutique styles
+│   └── styles.css              # Shared design system + [data-theme="plum"] overrides
 ├── js/
-│   ├── data.js                 # Exact product catalog, variants, prices, fragrances & fees
-│   └── app.js                  # Filtering, Quick View modal, Hamper builder, Cart & WhatsApp URL
-├── images/                     # Clean, swappable product & hero photography
-│   ├── hero-tree-tealights.jpg
-│   ├── hero-santa-candles.jpg
-│   ├── hero-snow-globe.jpg
-│   ├── hero-snowflake-glass.jpg
-│   ├── tree-tealights.jpg
-│   ├── star-tealights.jpg
-│   ├── layered-gift-tealights.jpg
-│   ├── layered-gift-card.jpg
-│   ├── daisy-bouquet.jpg
-│   ├── santa-candles.jpg
-│   ├── tree-pillar-candles.jpg
-│   ├── snowflake-candles.jpg
-│   ├── snowflake-glass-candles.jpg
-│   ├── gel-wax-snow-globe.jpg
-│   ├── sand-wax-jar.jpg
-│   └── berry-glass-jar.jpg
+│   ├── data.js                 # Unified CATALOG_PRICING config, DIWALI_ACTIVE flag & products
+│   └── app.js                  # Multi-page rendering, Mix & Match deal, Cart & WhatsApp checkout
+├── images/                     # Clean, swappable product photography
 └── README.md
 ```
 
@@ -38,44 +29,49 @@ A pure frontend boutique e-commerce storefront for **ARIKALA** (HRBR Layout, Kal
 
 ## How to Run Locally
 
-Because the site uses native ES modules (`<script type="module">`), serve the folder over a local HTTP server rather than opening `index.html` via `file://`:
-
-### Option 1: Python (built-in on macOS/Linux)
 ```bash
 python3 -m http.server 8080
 ```
-Then open `http://localhost:8080` in your browser.
+Then open `http://localhost:8080` (or `/festive.html` and `/shop.html`).
 
-### Option 2: Node.js (`serve`)
-```bash
-npx serve .
+---
+
+## Turning Off Diwali Special Pricing After the Season
+
+Open `js/data.js` and change line 10:
+```js
+export const DIWALI_ACTIVE = false;
 ```
-
-### Option 3: VS Code Live Server
-Open the project folder in VS Code and click **Go Live** on `index.html`.
+This automatically switches all seasonal items to their regular prices, hides struck-through prices, hides the Diwali deal banner, and disables the 3-medium-deepam Mix & Match bundle discount.
 
 ---
 
 ## Swapping Product Images
 
-All images live in `images/`. Replace any `.jpg` file keeping the exact same filename (or update paths in `index.html` and `js/data.js`):
+### Christmas Page (`index.html`)
+- `images/hero-tree-tealights.jpg`, `images/hero-santa-candles.jpg`, `images/hero-snow-globe.jpg`, `images/hero-snowflake-glass.jpg`
+- `images/tree-tealights.jpg`, `images/star-tealights.jpg`, `images/layered-gift-tealights.jpg`, `images/layered-gift-card.jpg`
+- `images/daisy-bouquet.jpg`, `images/santa-candles.jpg`, `images/tree-pillar-candles.jpg`
+- `images/snowflake-candles.jpg`, `images/snowflake-glass-candles.jpg`, `images/gel-wax-snow-globe.jpg`, `images/sand-wax-jar.jpg`, `images/berry-glass-jar.jpg`
 
-| Filename | Where Used |
-| --- | --- |
-| `images/hero-tree-tealights.jpg` | Hero Arch 1 & Glitter Christmas Tree Tealights modal gallery |
-| `images/hero-santa-candles.jpg` | Hero Arch 2 & Santa Candles modal gallery |
-| `images/hero-snow-globe.jpg` | Hero Arch 3, Open Graph preview & Gel Wax Snow Globe modal gallery |
-| `images/hero-snowflake-glass.jpg` | Hero Arch 4 & Snowflake Glass Candles modal gallery |
-| `images/tree-tealights.jpg` | Glitter Christmas Tree Tealights card, hamper & cart |
-| `images/star-tealights.jpg` | Glitter Star Tealights card, hamper & cart |
-| `images/layered-gift-tealights.jpg` | Layered Gift Tealights card, hamper & cart |
-| `images/layered-gift-card.jpg` | Layered Gift Tealights Quick View modal secondary photo |
-| `images/daisy-bouquet.jpg` | Daisy Bouquet Candles card, hamper & cart |
-| `images/santa-candles.jpg` | Santa Candles card, hamper & cart |
-| `images/tree-pillar-candles.jpg` | Christmas Tree Pillar Candles card, hamper & cart |
-| `images/snowflake-candles.jpg` | Snowflake Candles card, hamper & cart |
-| `images/snowflake-glass-candles.jpg` | Snowflake Glass Candles card, hamper & cart |
-| `images/gel-wax-snow-globe.jpg` | Gel Wax Snow Globe Jar card, hamper & cart |
-| `images/sand-wax-jar.jpg` | Sand Wax (Pearl Wax) Jar card, hamper & cart |
-| `images/berry-glass-jar.jpg` | Berry Glass Jar card, hamper & cart |
+### Festive Page (`festive.html`)
+- `images/peony-bloom-hero.jpg` (hero center showcase)
+- `images/rose-deepa.jpg` (Rose Deepa + hero showcase)
+- `images/daisy-deepa.jpg` (Daisy Flower Deepa)
+- `images/peony-deepa.jpg` (Peony Bloom Deepa)
+- `images/rose-heart-deepa.jpg` (Rose Heart Deepa)
+- `images/laddu-deepa.jpg` (Laddu Deepa)
+- `images/combo-two-premium.jpg` (Combo of Two Premium)
 
+### Shop All Page (`shop.html`)
+- `images/three-tins.jpg` (3 Tins loose)
+- `images/single-jar.jpg` (Single Jar + Festive hero showcase)
+- `images/single-tin.jpg` (Single Tin)
+- `images/two-jars-gift-box.jpg` (2 Jars Gift Box)
+- `images/tin-gift-box.jpg` (Tin Gift Box)
+- `images/deepa-gift-box.jpg` (Deepa Gift Box + Festive spotlight)
+- `images/peony-mould.jpg` (Peony Bloom Mould)
+- `images/daisy-mould.jpg` (Daisy Flower Mould)
+- `images/rose-heart-mould.jpg` (Rose Heart Mould)
+- `images/mini-peony-mould.jpg` (Mini Peony Mould)
+- `images/laddu-mould.jpg` (Moti Choor Laddu Mould)

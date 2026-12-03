@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARIKALA | Festive &amp; Diwali Special — Handmade Scented Flower Deepam</title>
+  <meta name="description"
+    content="Diwali Special limited batch from ARIKALA in HRBR Layout, Kalyan Nagar, Bengaluru. Handmade scented flower deepam in painted clay lamps — Rose, Daisy, Peony, Rose Heart &amp; Motichoor Laddu candles.">
+  <meta name="theme-color" content="#43124a">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ARIKALA">
+  <meta property="og:title" content="ARIKALA Festive &amp; Diwali Special | Handmade Flower Deepam">
+  <meta property="og:description"
+    content="Light up every corner of your home. Deepam from ₹89, any 3 medium deepam for ₹269 (mix &amp; match). Hand-poured in Bengaluru.">
+  <meta property="og:image" content="images/rose-deepa.jpg">
+  <meta property="og:locale" content="en_IN">
+
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2343124a'/%3E%3Crect x='5' y='5' width='54' height='54' rx='10' fill='none' stroke='%23f5b83d' stroke-width='2'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='32' fill='%23f7a8c4'%3EA%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+
+<body data-page="festive" data-theme="plum">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Shared Sticky Glass-Blur Navbar -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="ARIKALA Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+            <path d="M16 3v26M3 16h26M7 7l18 18M25 7L7 25" stroke="currentColor" stroke-width="1.35"
+              stroke-linecap="round" />
+            <circle cx="16" cy="16" r="3" fill="#43124a" stroke="currentColor" stroke-width="1.35" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ARIKALA</span>
+          <span class="brand-sub">Festive Edition</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-page-link" data-nav-page="christmas">Home (Christmas)</a></li>
+          <li><a href="festive.html" class="nav-page-link is-active" data-nav-page="festive" aria-current="page">Festive</a></li>
+          <li><a href="shop.html" class="nav-page-link" data-nav-page="shop">Shop All</a></li>
+          <li class="nav-divider" aria-hidden="true"></li>
+          <li><a href="#festive-collection">Deepam</a></li>
+          <li><a href="#deepa-gift-box-spotlight">Gift Box</a></li>
+          <li><a href="#festive-how-to-order">How to Order</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/919663197771?text=Hi%20ARIKALA!%20I%E2%80%99d%20love%20to%20order%20from%20your%20Festive%20Deepam%20collection."
+          target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-sm hide-mobile">
+          WhatsApp
+        </a>
+
+        <button type="button" id="open-cart-btn" class="cart-trigger" aria-label="Open shopping cart"
+          aria-haspopup="dialog" aria-expanded="false" aria-controls="cart-drawer">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 7h12l1 13H5L6 7z" />
+            <path d="M9 7a3 3 0 0 1 6 0" />
+          </svg>
+          <span class="cart-trigger-label">Bag</span>
+          <span class="cart-count" id="header-cart-count" aria-live="polite">0</span>
+        </button>
+
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-trigger" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- FESTIVE HERO -->
+    <section class="hero" id="festive-hero" aria-labelledby="festive-hero-heading">
+      <canvas id="hero-particles" class="hero-particles" aria-hidden="true"></canvas>
+
+      <div class="container hero-frame">
+        <div class="hero-content">
+          <p class="hero-eyebrow">
+            <span class="ornament-dot" aria-hidden="true">✦</span>
+            Diwali Special • Limited Batch
+            <span class="ornament-dot" aria-hidden="true">✦</span>
+          </p>
+          <p class="hero-brand-script">Handmade scented candles &amp; flower deepam</p>
+          <h1 id="festive-hero-heading" class="hero-title">Light up every corner of your home</h1>
+          <p class="hero-subtitle">
+            Sculpted floral &amp; mithai candles hand-poured in painted terracotta clay lamps at HRBR Layout, Kalyan Nagar, Bengaluru.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#festive-collection" class="btn btn-gold">
+              <span>Shop Flower Deepam</span>
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="https://wa.me/919663197771?text=Hi%20ARIKALA!%20I%20would%20like%20to%20order%20from%20the%20Diwali%20%26%20Festive%20Deepam%20collection."
+              target="_blank" rel="noopener noreferrer" class="btn btn-outline-cream">
+              <span>Order on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3 Circular Medallion Showcases (Painted Clay Lamps) -->
+        <div class="festive-hero-showcase" aria-label="Featured painted clay lamp deepam">
+          <a href="#rose-deepa" class="festive-medallion" data-product-jump="rose-deepa">
+            <div class="festive-circle">
+              <img src="images/rose-deepa.jpg" alt="Rose Deepa candle in a painted terracotta clay lamp" width="248" height="248" fetchpriority="high">
+            </div>
+            <span>Rose Deepa</span>
+          </a>
+
+          <a href="#peony-deepa" class="festive-medallion festive-medallion-center" data-product-jump="peony-deepa">
+            <div class="festive-circle">
+              <img src="images/peony-bloom-hero.jpg" alt="Sculpted purple peony bloom scented candle" width="249" height="248" fetchpriority="high">
+            </div>
+            <span>Peony Bloom</span>
+          </a>
+
+          <a href="shop.html#single-jar" class="festive-medallion">
+            <div class="festive-circle">
+              <img src="images/single-jar.jpg" alt="Handmade scented glass jar candle" width="249" height="247" fetchpriority="high">
+            </div>
+            <span>Scented Jars</span>
+          </a>
+        </div>
+
+        <!-- Diwali Deal Banner (hidden automatically when DIWALI_ACTIVE = false) -->
+        <div class="deal-banner" data-diwali-only>
+          <p class="deal-banner-kicker">Limited Diwali Deal</p>
+          <h2>Deepam from just ₹89</h2>
+          <p class="deal-banner-sub">Any 3 medium deepam for ₹269 (mix &amp; match, peony extra)</p>
+          <span class="deal-banner-pill">Limited Diwali Batch</span>
+        </div>
+
+        <div class="festive-pillars">
+          <div class="festive-pillar">
+            <h3>Handmade</h3>
+            <p>Small batches, made fresh in painted clay lamps</p>
+          </div>
+          <div class="festive-pillar">
+            <h3>Scented (Free)</h3>
+            <p>Blueberry · Vanilla · Coffee · Lemongrass</p>
+          </div>
+          <div class="festive-pillar">
+            <h3>Gift-Ready</h3>
+            <p>Premium boxes &amp; festive ribbon available</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+          <path d="M0,38 C240,8 480,62 740,34 C1000,6 1240,56 1440,28 L1440,70 L0,70 Z" fill="#fff6ec" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- FESTIVE PRODUCTS GRID -->
+    <section class="section collection-section" id="festive-collection" aria-labelledby="festive-collection-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker">Candles in Painted Clay Lamps</p>
+          <h2 id="festive-collection-heading" class="section-title">Diwali &amp; Festive Deepam</h2>
+          <p class="section-lead">
+            Medium = everyday glow · Large = bigger bloom, longer burn. Fragrance is free with every candle.
+          </p>
+        </header>
+
+        <div class="mix-match-strip reveal" data-diwali-only>
+          <strong>MIX &amp; MATCH: ANY 3 MEDIUM DEEPAM FOR ₹269</strong>
+          <span>Applied automatically in your bag across Rose, Daisy, Laddu &amp; Peony (peony +₹20 extra). Regular prices struck through apply after Diwali.</span>
+        </div>
+
+        <p class="collection-filter-status visually-hidden" id="collection-status" aria-live="polite"></p>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Populated dynamically via js/app.js -->
+        </div>
+
+        <p class="deepa-guide-note reveal">
+          <strong>Medium</strong> = everyday glow &nbsp;•&nbsp; <strong>Large</strong> = bigger bloom, longer burn
+        </p>
+      </div>
+    </section>
+
+    <!-- DEEPA GIFT BOX SPOTLIGHT -->
+    <section class="section" id="deepa-gift-box-spotlight" aria-labelledby="deepa-spotlight-heading">
+      <div class="container">
+        <div class="spotlight-card reveal">
+          <img src="images/deepa-gift-box.jpg" alt="Four flower deepam packed in a festive Deepa Gift Box" class="spotlight-img" width="248" height="248" loading="lazy">
+          <div class="spotlight-copy">
+            <p class="section-kicker">Ready-to-Gift Festive Box</p>
+            <h2 id="deepa-spotlight-heading">Deepa Gift Box — 4 Flower Deepa + Premium Box</h2>
+            <p>
+              Looking for a ready-to-gift Diwali box with zero wrapping hassle? Pick any 4 flower deepam designs inside a premium quality gift box with ribbon and your favourite fragrance — starting at <strong>₹599</strong> <s class="price-struck" data-diwali-only>₹699</s>.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:1.1rem;">
+              <a href="shop.html#deepa-gift-box" class="btn btn-burgundy">Pick Your 4 Deepa in Shop All</a>
+              <a href="shop.html" class="btn btn-outline-gold">Explore All Gift Boxes</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO ORDER STRIP -->
+    <section class="festive-steps-section" id="festive-how-to-order" aria-labelledby="festive-steps-heading">
+      <div class="container">
+        <div class="festive-steps-card reveal">
+          <p class="section-kicker">Made Right Here in HRBR Layout, Kalyan Nagar</p>
+          <h2 id="festive-steps-heading" class="section-title" style="margin-bottom:0.4rem;">How to Order</h2>
+          <p class="section-lead" style="margin-inline:auto;max-width:52ch;">Small batches · Made fresh · Gift-ready · Standard packaging ₹30 + delivery ₹50 (far-away at actuals).</p>
+
+          <ol class="festive-steps-grid">
+            <li>
+              <span class="festive-step-num" aria-hidden="true">1</span>
+              <h3>Pick your favourites</h3>
+              <p>Select Medium or Large deepam &amp; your free fragrance.</p>
+            </li>
+            <li>
+              <span class="festive-step-num" aria-hidden="true">2</span>
+              <h3>WhatsApp us</h3>
+              <p>Checkout directly from your bag — mix &amp; match applies automatically.</p>
+            </li>
+            <li>
+              <span class="festive-step-num" aria-hidden="true">3</span>
+              <h3>Get it delivered</h3>
+              <p>Freshly packed in Kalyan Nagar for Bengaluru or outstation dispatch.</p>
+            </li>
+          </ol>
+
+          <a href="https://wa.me/919663197771?text=Hi%20ARIKALA!%20I%E2%80%99d%20like%20to%20order%20Diwali%20flower%20deepam."
+             target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+            WhatsApp to Order — 96631 97771
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">ARIKALA</p>
+        <p class="footer-collection">Festive &amp; Seasonal Candle Atelier</p>
+        <p class="footer-tagline">Handmade in small batches, with love.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Atelier Address</h3>
+        <address class="footer-address">
+          HRBR Layout, Kalyan Nagar<br>
+          Bengaluru, Karnataka
+        </address>
+        <p class="footer-note">Small-batch studio pickups &amp; local Bengaluru dispatch available.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Order &amp; Connect</h3>
+        <ul class="footer-links">
+          <li>
+            <a href="https://wa.me/919663197771?text=Hi%20ARIKALA!%20I%E2%80%99d%20like%20to%20place%20an%20order."
+              target="_blank" rel="noopener noreferrer">
+              WhatsApp: 96631 97771
+            </a>
+          </li>
+          <li>
+            <a href="tel:+919663197771">Call: +91 96631 97771</a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/arikala_atelier_/" target="_blank" rel="noopener noreferrer">
+              Instagram: @arikala_atelier_
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 ARIKALA. Made fresh at HRBR Layout, Kalyan Nagar, Bengaluru.</p>
+      <p>Made by hand, with love, just for you.</p>
+    </div>
+  </footer>
+
+  <!-- PRODUCT QUICK VIEW MODAL -->
+  <dialog id="product-modal" class="product-dialog" closedby="any" aria-labelledby="modal-product-title">
+    <div class="modal-shell">
+      <button type="button" class="dialog-close-btn" id="close-product-modal" command="close" commandfor="product-modal"
+        aria-label="Close product details">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="modal-body" id="modal-product-content"></div>
+    </div>
+  </dialog>
+
+  <!-- SHARED SLIDE-IN CART DRAWER -->
+  <dialog id="cart-drawer" class="cart-dialog" aria-labelledby="cart-drawer-title">
+    <div class="drawer-backdrop-tap" data-close-drawer></div>
+    <aside class="cart-panel">
+      <div class="cart-header">
+        <div>
+          <h1 id="cart-drawer-title" class="cart-title">Your Festive Bag</h1>
+          <p class="cart-subtitle" id="cart-drawer-subtitle">0 items selected</p>
+        </div>
+        <button type="button" class="dialog-close-btn" id="close-cart-btn" aria-label="Close shopping bag" autofocus>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="cart-items-scroll" id="cart-items-container"></div>
+
+      <div class="cart-footer" id="cart-footer">
+        <div class="cart-giftbox-toggle" id="cart-giftbox-wrap">
+          <label class="giftbox-toggle" for="cart-giftbox-checkbox">
+            <input type="checkbox" id="cart-giftbox-checkbox">
+            <span class="giftbox-toggle-box" aria-hidden="true"></span>
+            <span class="giftbox-toggle-text">
+              <strong>Add Premium Gift Box (+₹100)</strong>
+              <small>Ready-to-gift boutique box &amp; ribbon</small>
+            </span>
+          </label>
+        </div>
+        <p class="cart-giftbox-included-note" id="cart-giftbox-included-note" hidden>
+          Premium gift box &amp; ribbon are already included with your Gift Box selection(s).
+        </p>
+
+        <div class="cart-customer-note">
+          <label for="cart-delivery-area">Delivery area / Gift note (optional)</label>
+          <input type="text" id="cart-delivery-area" placeholder="e.g. Kalyan Nagar, Bengaluru / Happy Diwali!"
+            maxlength="140">
+        </div>
+
+        <dl class="cart-summary-lines">
+          <div class="summary-line summary-line-deal" id="cart-deal-line" hidden>
+            <dt id="cart-deal-label">Deal applied</dt>
+            <dd id="cart-deal-amount">−₹0</dd>
+          </div>
+          <div class="summary-line">
+            <dt>Candles Subtotal</dt>
+            <dd id="cart-subtotal">₹0</dd>
+          </div>
+          <div class="summary-line">
+            <dt>Standard Packaging</dt>
+            <dd id="cart-packaging">₹30</dd>
+          </div>
+          <div class="summary-line">
+            <dt>Delivery Charge</dt>
+            <dd id="cart-delivery">₹50</dd>
+          </div>
+          <div class="summary-line" id="cart-giftbox-line" hidden>
+            <dt>Premium Gift Box</dt>
+            <dd id="cart-giftbox-fee">₹100</dd>
+          </div>
+          <div class="summary-line summary-line-total">
+            <dt>Total</dt>
+            <dd id="cart-total">₹0</dd>
+          </div>
+        </dl>
+
+        <p class="cart-faraway-note">
+          Note: Far-away deliveries are charged at actual delivery cost (confirmed on WhatsApp before payment).
+        </p>
+
+        <div class="cart-cta-stack">
+          <a id="whatsapp-checkout-btn" href="https://wa.me/919663197771" target="_blank" rel="noopener noreferrer"
+            class="btn btn-gold btn-block">
+            Checkout via WhatsApp
+          </a>
+          <button type="button" id="clear-cart-btn" class="btn-text-muted">Clear bag</button>
+        </div>
+      </div>
+    </aside>
+  </dialog>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <dialog id="mobile-nav-drawer" class="mobile-nav-dialog" aria-label="Mobile navigation">
+    <div class="drawer-backdrop-tap" data-close-mobile-nav></div>
+    <nav class="mobile-nav-panel">
+      <div class="mobile-nav-head">
+        <span class="brand-name">ARIKALA</span>
+        <button type="button" class="dialog-close-btn" id="close-mobile-nav-btn" aria-label="Close navigation menu"
+          autofocus>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <p class="mobile-nav-group-label">Collections</p>
+      <ul class="mobile-nav-links">
+        <li><a href="index.html" data-nav-page="christmas">Home (Christmas)</a></li>
+        <li><a href="festive.html" data-nav-page="festive" class="is-active" aria-current="page">Festive (Diwali)</a></li>
+        <li><a href="shop.html" data-nav-page="shop">Shop All</a></li>
+      </ul>
+      <p class="mobile-nav-group-label">On This Page</p>
+      <ul class="mobile-nav-links">
+        <li><a href="#festive-collection">Flower Deepam</a></li>
+        <li><a href="#deepa-gift-box-spotlight">Deepa Gift Box</a></li>
+        <li><a href="#festive-how-to-order">How to Order</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <a href="https://wa.me/919663197771?text=Hi%20ARIKALA!%20I%E2%80%99d%20like%20to%20order%20from%20your%20Festive%20collection."
+          target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-block">Order on WhatsApp</a>
+        <a href="tel:+919663197771" class="btn btn-outline-cream btn-block">Call 96631 97771</a>
+      </div>
+    </nav>
+  </dialog>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-region" role="region" aria-label="Notifications">
+    <div id="cart-toast" popover="manual" class="cart-toast">
+      <div class="toast-content">
+        <span class="toast-icon" aria-hidden="true">✦</span>
+        <div class="toast-text">
+          <strong id="toast-title">Added to your bag</strong>
+          <span id="toast-detail"></span>
+        </div>
+        <button type="button" id="toast-open-cart" class="toast-action">View Bag</button>
+        <button type="button" popovertarget="cart-toast" popovertargetaction="hide" class="toast-close"
+          aria-label="Dismiss notification">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="sr-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  </div>
+</body>
+
+</html>

@@ -65,7 +65,7 @@
   <script type="module" src="js/app.js"></script>
 </head>
 
-<body>
+<body data-page="christmas">
   <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
 
   <!-- Sticky Glass-Blur Navigation -->
@@ -87,12 +87,13 @@
 
       <nav class="primary-nav" aria-label="Primary">
         <ul class="nav-list">
+          <li><a href="index.html" class="nav-page-link is-active" data-nav-page="christmas" aria-current="page">Home (Christmas)</a></li>
+          <li><a href="festive.html" class="nav-page-link" data-nav-page="festive">Festive</a></li>
+          <li><a href="shop.html" class="nav-page-link" data-nav-page="shop">Shop All</a></li>
+          <li class="nav-divider" aria-hidden="true"></li>
           <li><a href="#collection">Collection</a></li>
           <li><a href="#hamper-builder">Gift Hamper</a></li>
-          <li><a href="#why-arikala">Why Arikala</a></li>
-          <li><a href="#fragrances">Fragrances</a></li>
           <li><a href="#how-to-order">How to Order</a></li>
-          <li><a href="#corporate-gifting">Bulk Gifting</a></li>
         </ul>
       </nav>
 
@@ -637,7 +638,7 @@
     </div>
 
     <div class="container footer-bottom">
-      <p>&copy; 2026 ARIKALA. Handmade scented candles — HRBR Layout, Kalyan Nagar, Bengaluru.</p>
+      <p>&copy; 2026 ARIKALA. Made fresh at HRBR Layout, Kalyan Nagar, Bengaluru.</p>
       <p>Made by hand, with love, just for you.</p>
     </div>
   </footer>
@@ -680,7 +681,7 @@
       </div>
 
       <div class="cart-footer" id="cart-footer">
-        <div class="cart-giftbox-toggle">
+        <div class="cart-giftbox-toggle" id="cart-giftbox-wrap">
           <label class="giftbox-toggle" for="cart-giftbox-checkbox">
             <input type="checkbox" id="cart-giftbox-checkbox">
             <span class="giftbox-toggle-box" aria-hidden="true"></span>
@@ -690,6 +691,9 @@
             </span>
           </label>
         </div>
+        <p class="cart-giftbox-included-note" id="cart-giftbox-included-note" hidden>
+          Premium gift box &amp; ribbon are already included with your Gift Box selection(s).
+        </p>
 
         <div class="cart-customer-note">
           <label for="cart-delivery-area">Delivery area / Gift note (optional)</label>
@@ -698,6 +702,10 @@
         </div>
 
         <dl class="cart-summary-lines">
+          <div class="summary-line summary-line-deal" id="cart-deal-line" hidden>
+            <dt id="cart-deal-label">Deal applied</dt>
+            <dd id="cart-deal-amount">−₹0</dd>
+          </div>
           <div class="summary-line">
             <dt>Candles Subtotal</dt>
             <dd id="cart-subtotal">₹0</dd>
@@ -749,11 +757,16 @@
           </svg>
         </button>
       </div>
+      <p class="mobile-nav-group-label">Collections</p>
       <ul class="mobile-nav-links">
-        <li><a href="#collection">Shop Collection</a></li>
+        <li><a href="index.html" data-nav-page="christmas" class="is-active" aria-current="page">Home (Christmas)</a></li>
+        <li><a href="festive.html" data-nav-page="festive">Festive (Diwali)</a></li>
+        <li><a href="shop.html" data-nav-page="shop">Shop All</a></li>
+      </ul>
+      <p class="mobile-nav-group-label">On This Page</p>
+      <ul class="mobile-nav-links">
+        <li><a href="#collection">Christmas Collection</a></li>
         <li><a href="#hamper-builder">Build Your Own Hamper</a></li>
-        <li><a href="#why-arikala">Why Arikala</a></li>
-        <li><a href="#fragrances">Our Fragrances</a></li>
         <li><a href="#how-to-order">How to Order &amp; Delivery</a></li>
         <li><a href="#corporate-gifting">Bulk &amp; Corporate Gifting</a></li>
       </ul>
